@@ -1,3 +1,5 @@
 <?php
-echo "Bienvenido";
+function saludo() {
+    return "Bienvenido.";
+}
 ?>
