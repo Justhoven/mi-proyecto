@@ -1,5 +1,8 @@
 <?php
 function saludo() {
-    return "Bienvenido.";
+    return "Bienvenido.<br>";
+}
+function mensajePersonalizado(){
+    return "Este mensaje es para ti.<br>";
 }
 ?>
