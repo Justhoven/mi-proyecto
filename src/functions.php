@@ -9,4 +9,6 @@ function mensajePersonalizado(){
 echo "edit main";
 
 echo "edit desde rama";
+
+echo "nuevo edit desde func2";
 ?>
